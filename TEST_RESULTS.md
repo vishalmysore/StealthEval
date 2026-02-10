@@ -1,7 +1,7 @@
 # StealthEval Test Results
 
 **Date**: February 10, 2026  
-**API Key**: NVIDIA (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)  
+**API Key**: NVIDIA 
 **Test Mode**: Simulated Responses (Demo)  
 
 ## Build Status
@@ -149,7 +149,7 @@ ai.provider=nvidia
 ai.model=nvidia/nemotron-nano-12b-v2-vl
 ai.temperature=0.7
 ai.max_tokens=2000
-ai.api.key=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
+ai.api.key=
 ```
 
 ### Evaluation Settings
